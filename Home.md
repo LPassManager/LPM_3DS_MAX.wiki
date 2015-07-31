@@ -1,1 +1,1 @@
-Welcome to the LPM_3DS_MAX wiki!
+Welcome to the LPM Wiki!
