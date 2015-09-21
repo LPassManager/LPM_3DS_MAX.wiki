@@ -1,1 +1,1 @@
-Welcome to the LPM Wiki!
+Welcome to the LPM Wiki
